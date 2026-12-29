@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@map-component/vue-tmap": "^1.0.1",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "element-china-area-data": "^6.1.0",
     "element-plus": "^2.11.1",
     "jsencrypt": "^3.3.2",
     "nprogress": "^0.2.0",
     "pinia": "^2.1.7",
     "pinia-plugin-persistedstate": "^3.2.1",
-    "qs": "^6.16.0",
+    "qs": "^6.16.1",
     "unplugin-auto-import": "^0.17.5",
     "unplugin-vue-components": "^0.26.0",
     "vue": "^3.5.43",
@@ -33,6 +33,6 @@
     "eslint": "^8.57.0",
     "eslint-plugin-vue": "^10.11.1",
     "prettier": "^3.2.5",
-    "vite": "^8.3.5"
+    "vite": "^8.4.6"
   }
 }
